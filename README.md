@@ -27,5 +27,5 @@ Most of my repos are private because they either belong to my employer or sit ne
 ## Background
 
 - BS, Energy Resource Management and Development, University of Wyoming
-- AMPP Basic Coatings Inspector (CIP Level 1)
+- AMPP CIP Level 2 coatings inspector
 - Working through CS50P, Harvard's Python course
